@@ -1,4 +1,4 @@
-import axios, { type AxiosResponse } from "axios";
+import axios from "axios";
 import type { Movie } from "../types/movie";
 
 interface FetchMoviesResponse {
@@ -12,7 +12,7 @@ export const fetchMovies = async (query: string): Promise<Movie[]> => {
     throw new Error("VITE_TMDB_TOKEN is not defined");
   }
 
-  const response: AxiosResponse<FetchMoviesResponse> = await axios.get(
+  const response = await axios.get<FetchMoviesResponse>(
     "https://api.themoviedb.org/3/search/movie",
     {
       params: {
