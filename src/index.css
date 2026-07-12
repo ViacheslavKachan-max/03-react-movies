@@ -1,10 +1,13 @@
 body {
     margin: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    background:
+        radial-gradient(circle at top left, #e4f0ff 0%, transparent 35%),
+        radial-gradient(circle at right 15%, #fff0d1 0%, transparent 30%), #f8fbff;
     min-height: 100vh;
+    color: #18243d;
 }
 
 #root {
-    padding: 16px;
+    min-height: 100vh;
 }
